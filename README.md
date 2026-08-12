@@ -444,5 +444,18 @@ This project demonstrates practical experience in:
 * Investigated the **causes behind delays**
 * Performed airline, airport, route, and time-based analysis
 * Converted raw operational data into business insights
+## 📂 Project Files & Dataset
+
+Due to GitHub file-size limitations, the complete project files and large datasets are hosted separately.
+
+### ✈️ Flight Delay & Cancellation Analysis
+
+The complete project folder, including the **full dataset, Power BI file, cleaned data, and supporting files**, is available here:
+
+👉 **[Access Complete Project Files – Google Drive](https://drive.google.com/drive/folders/1BB5xx6R5o2lhRa0kcPQfnsbyF8f0sYjZ?usp=sharing)**
+
+The GitHub repository contains the project documentation, SQL queries, Python notebooks, dashboard preview, and other supporting files.
+
+> **Note:** The complete dataset contains **5.8M+ flight records**, so the raw dataset and large Power BI files are hosted externally rather than directly in this repository.
 
 ---
